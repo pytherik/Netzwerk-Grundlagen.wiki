@@ -2,14 +2,14 @@
 
 Die drei Hauptmodi
 ```
->              User EXEC Mode
-#              Privilegierter EXEC-Modus
-(config)#      Globaler Konfigurationsmodus
+>_                User EXEC Mode
+#_                Privilegierter EXEC-Modus
+(config)#_        Globaler Konfigurationsmodus
 ```
 weitere...
 ```
-(config-if)#   Schnittstellen-Konfigurationsmodus
-(config-line)# Line-Konsolen-Konfigurationsmodus
+(config-if)#_     Schnittstellen-Konfigurationsmodus
+(config-line)#_   Line-Konsolen-Konfigurationsmodus
 usw.
 ```
 
