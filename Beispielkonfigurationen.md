@@ -15,7 +15,7 @@ spanning-tree extend system-id
 spanning-tree vlan 1-2 priority 28672
 
 interface range FastEthernet0/1-12
- (switchport access vlan 1)                            wird nicht angezeigt, da vlan 1 das Default-Vlan ist
+ (switchport access vlan 1)                   wird nicht angezeigt, da vlan 1 das Default-Vlan ist
  switchport mode access
 
 interface range FastEthernet0/13-24
