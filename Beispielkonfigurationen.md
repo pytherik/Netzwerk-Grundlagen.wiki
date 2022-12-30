@@ -6,13 +6,13 @@
 
 ### Access Switch (2960)
 ```
-hostname AS1
+(c)# hostname AS1
 
-no ip domain-lookup
-
-spanning-tree mode rapid-pvst
-spanning-tree extend system-id
-spanning-tree vlan 1-2 priority 28672
+(c)# no ip domain-lookup
+(c)# vlan 10
+(c)# vlan 20
+(c)# spanning-tree mode rapid-pvst
+(c)# spanning-tree vlan 1-2 priority 28672
 
 interface range FastEthernet0/1-12
  (switchport access vlan 1)                   wird nicht angezeigt, da vlan 1 das Default-Vlan ist
